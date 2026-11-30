@@ -1182,6 +1182,85 @@ body.map-dialog-open {
   font-weight: 700;
 }
 
+.free-download-complete {
+  padding: 18px 16px;
+  border: 2px solid #c5c5c5;
+  border-radius: 12px;
+  background: var(--white);
+  text-align: center;
+}
+
+.free-download-success-icon {
+  display: block;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 8px;
+}
+
+.free-download-complete h2 {
+  margin: 0 0 12px;
+  color: var(--primary-blue);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.free-download-complete-message {
+  margin: 0 0 4px;
+  color: var(--ink);
+}
+
+.download-promotion {
+  position: relative;
+  margin: 18px 4px 4px;
+  padding: 10px 12px 10px 22px;
+  border: 1px solid var(--ink);
+  border-radius: 10px;
+  background: rgb(255 255 255 / 90%);
+}
+
+html[lang="my"] .download-promotion {
+  padding-left: 80px;
+}
+
+.download-promotion p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.875rem;
+}
+
+.free-download-promotion-more {
+  display: flex;
+  width: fit-content;
+  min-width: 120px;
+  margin: 10px auto 0;
+  border: 1.5px solid var(--primary-blue);
+  background: var(--primary-blue);
+  color: var(--white);
+}
+
+.free-download-promotion-more:hover {
+  border-color: var(--primary-blue-hover);
+  background: var(--primary-blue-hover);
+  color: var(--white);
+}
+
+.download-discount-tag {
+  position: absolute;
+  top: 50%;
+  left: -12px;
+  display: grid;
+  justify-items: center;
+  padding: 3px 5px;
+  border-radius: 4px;
+  background: var(--primary-blue);
+  box-shadow: var(--shadow-sm);
+  color: var(--white);
+  font-size: 0.6875rem;
+  font-weight: 800;
+  line-height: 1;
+  transform: translateY(-50%) rotate(-12deg);
+}
+
 .paid-selected-map {
   margin: 0 !important;
   color: var(--muted) !important;
@@ -1460,6 +1539,7 @@ body.map-dialog-open {
 
 .download-form > .download-button:hover {
   background: var(--primary-blue-hover);
+  color: var(--white);
   border-color: var(--primary-blue-hover);
 }
 

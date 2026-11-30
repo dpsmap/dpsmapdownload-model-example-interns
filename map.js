@@ -519,6 +519,7 @@ function showDownloadForm(kind, preservePaidMapSelection = false) {
   document.getElementById("kpayPanel").hidden = true;
   document.getElementById("paidDownloadChoices").hidden = !isPaid;
   document.getElementById("freeDownloadForm").hidden = !isFree;
+  document.getElementById("freeDownloadComplete").hidden = true;
   document.getElementById("requestDownloadForm").hidden = true;
   document.getElementById("downloadFormStatus").textContent = "";
   forms.hidden = isPaid;
@@ -530,6 +531,22 @@ function showDownloadForm(kind, preservePaidMapSelection = false) {
     updatePaidFlowBackLabel("Back to download types");
     forms.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
+}
+
+function showPaidDownloadForCurrentMap() {
+  showDownloadForm("paid");
+  if (paidMapVersionField.hidden) return;
+
+  const mapVersions = getRegionMapVersions(currentMapSource);
+  const language = mapVersions
+    ? currentMapSource === mapVersions.myanmar ? "my" : "en"
+    : currentMapSource === "assets/maps/myanmar-burmese.jpg" ? "my" : "en";
+  const languageInput = document.querySelector(`input[name="paidMapLanguage"][value="${language}"]`);
+  if (!(languageInput instanceof HTMLInputElement)) {
+    throw new Error(`Missing paid map language option: ${language}`);
+  }
+  languageInput.checked = true;
+  applyPaidMapSelection();
 }
 
 function showPaidDownloadCategory(category) {
@@ -1003,7 +1020,9 @@ function getNextKpayTokenNumber() {
 document.getElementById("freeDownloadForm").addEventListener("submit", event => {
   event.preventDefault();
   downloadCurrentMap();
-  document.getElementById("downloadFormStatus").textContent = "Your map download has started.";
+  document.getElementById("freeDownloadForm").hidden = true;
+  document.getElementById("freeDownloadComplete").hidden = false;
+  document.getElementById("downloadFormStatus").textContent = "";
 });
 
 

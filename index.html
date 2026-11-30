@@ -580,6 +580,25 @@
           </div>
           <button type="submit" class="download-button free-button">Submit &amp; download map</button>
         </form>
+        <section id="freeDownloadComplete" class="free-download-complete" hidden aria-labelledby="freeDownloadCompleteTitle">
+          <svg class="free-download-success-icon" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <circle cx="50" cy="50" r="49" fill="#2587e8"></circle>
+            <path d="M38 69 18 49l10-10 10 10 35-35 10 10z" fill="#fff"></path>
+          </svg>
+          <h2 id="freeDownloadCompleteTitle" data-en="Thank you!" data-my="ကျေးဇူးတင်ပါတယ်!">Thank you!</h2>
+          <p class="free-download-complete-message" data-en="Your map download is completed." data-my="သင့်မြေပုံကို ဒေါင်းလုဒ်ရယူပြီးပါပြီ။">Your map download is complete.</p>
+          <p class="free-download-complete-message" data-en="Thank you for choosing DPS Map. We hope you enjoy using your map!" data-my="DPS Map ကို ရွေးချယ်ပေးသည့်အတွက် ကျေးဇူးတင်ပါသည်။ မြေပုံကို အသုံးပြုရာတွင် အဆင်ပြေပါစေ။">Thank you for choosing DPS Map. We hope you enjoy using your map!</p>
+          <div class="download-promotion">
+            <span class="download-discount-tag" aria-label="25 percent off"><span data-en="25%" data-my="၂၅%">25%</span><span data-en="OFF" data-my="လျှော့ဈေး">OFF</span></span>
+            <p><strong data-en="Special Promotion Offer!" data-my="အထူးပရိုမိုးရှင်း အစီအစဉ်!">Special Promotion Offer!</strong><br>
+              <span data-en="Get your PDF file, originally priced at" data-my="PDF ဖိုင်၏ မူရင်းဈေးနှုန်းမှာ">Get your PDF file, originally priced at</span>
+              <strong><del>450,000 MMK</del></strong>
+              <span data-en=", for just" data-my=" ဖြစ်ပြီး ယခု">, for just</span>
+              <strong>350,000 MMK</strong><span data-en="!" data-my=" ဖြင့် ရရှိနိုင်ပါသည်။">!</span>
+            </p>
+            <button type="button" class="download-button free-download-promotion-more" data-en="See more" data-my="ပိုမိုကြည့်ရှုရန်" onclick="showPaidDownloadForCurrentMap()">See more</button>
+          </div>
+        </section>
         <form id="requestDownloadForm" class="download-form request-form" hidden>
           <h3 id="requestFormTitle">Paid Download</h3>
           <p class="paid-selected-map"><span data-en="Selected map:" data-my="ရွေးချယ်ထားသောမြေပုံ">Selected map:</span> <strong id="paidSelectedMap"></strong></p>
@@ -824,7 +843,6 @@
                 "Scan the KBZPay QR code and enter the displayed total.": "KBZPay QR ကုဒ်ကို ဖတ်ပြီး ပြသထားသော စုစုပေါင်းငွေကို ထည့်သွင်းပါ။",
                 "Back to map": "မြေပုံသို့ပြန်သွားရန်",
                 "No matching maps found.": "ကိုက်ညီသောမြေပုံ မတွေ့ပါ။",
-                "Your map download has started.": "သင့်မြေပုံကို ဒေါင်းလုဒ်ရယူနေပါပြီ။",
                 "No map image is available for this selection.": "ဤရွေးချယ်မှုအတွက် မြေပုံပုံရိပ် မရရှိနိုင်ပါ။",
                 "Main Pages": "အဓိကစာမျက်နှာများ",
                 "Home": "ပင်မစာမျက်နှာ",
