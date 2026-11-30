@@ -26,7 +26,7 @@ const districtImages = {
   "Myingyan":"မြင်းခြံခရိုင်.jpg", "Pyin Oo Lwin":"ပြင်ဦးလွင်ခရိုင်.jpg", "Maubin":"မအူပင်ခရိုင်.jpg",
   "Kyonpyaw":"ကျုံပျော်ခရိုင်.jpg", "Thayet":"သရက်ခရိုင်.jpg", "Katha":"ကသာခရိုင်.jpg",
   "Shwebo":"ရွှေဘိုခရိုင်.jpg", "Bokpyin":"ဘုတ်ပြင်းခရိုင်.jpg", "Tiddim":"တီးတန်.jpg", "Minbu":"Minn Buu District.jpg",
-  "Chauk":"ချောက်ကြီးပုံ.png", "Bhamo":"ဗန်းမော်ခရိုင်.jpg", "Myitkyina":"မြစ်ကြီးနားခရိုင်.jpg"
+  "Chauk":"ချောက်ကြီးပုံ.png"
 };
 const cityFolder = "city-images/city/မြို့/";
 const cityImages = {
@@ -36,7 +36,6 @@ const cityImages = {
   "Kunchankone": cityFolder + "ရန်ကုန်တိုင်း/ကွမ်းခြံကုန်း_.jpg",
   "Kawhmu": cityFolder + "ရန်ကုန်တိုင်း/ကော့မှူး_.jpg",
   "Hlegu": cityFolder + "ရန်ကုန်တိုင်း/လှည်းကူး_.jpg",
-  "Kyauktan": cityFolder + "ရန်ကုန်တိုင်း/ကျောက်တန်း_.jpg",
   "Mandalay": cityFolder + "မန္တလေးတိုင်း/The map of mandalay.jpg",
   "Pyin Oo Lwin": cityFolder + "မန္တလေးတိုင်း/ပြင်ဦးလွင်.jpg",
   "Meiktila": cityFolder + "မန္တလေးတိုင်း/မိတ္ထီလာမြို့.jpg",
@@ -258,9 +257,6 @@ const regionMaps = {
       "Rakhine State": [["assets/regions/rakhine.jpg", "Rakhine State"]],
       "Sagaing Region": [["assets/regions/sagaing.jpg", "Sagaing Region"]],
       "Shan State": [["assets/regions/shan.jpg", "Shan State"]],
-      "Shan-East State": [["assets/regions/shan-east.jpg", "Eastern Shan State"]],
-      "Shan-North State": [["assets/regions/shan-north.jpg", "Northern Shan State"]],
-      "Shan-South State": [["assets/regions/shan-south.jpg", "Southern Shan State"]],
       "Tanintharyi Region": [["assets/regions/tanintharyi.jpg", "Tanintharyi Region"]]
     };
 paidMapVersionField.addEventListener("change", applyPaidMapSelection);
