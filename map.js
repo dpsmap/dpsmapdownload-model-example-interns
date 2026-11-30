@@ -21,12 +21,11 @@ function selectOption(id, value) {
 }
 const districtImages = {
   "Hmawbi":"Hmawbi_DT_oveall.jpg", "Dagon Myothit":"ဒဂုံမြို့သစ်ခရိုင်.jpg", "Insein":"အင်းစိန်ခရိုင်.jpg",
-  "Kamayut":"ကမာရွတ်ခရိုင်.jpg", "Twante":"တွံတေးခရိုင် ၂.png", "Botahtaung":"ဗိုလ်တထောင်ခရိုင်_.jpg",
+  "Kamayut":"ကမာရွတ်ခရိုင်.jpg", "Twanty":"တွံတေးခရိုင် ၂.png", "Botahtaung":"ဗိုလ်တထောင်ခရိုင်_.jpg",
   "Mingaladon":"မင်္ဂလာဒုံခရိုင်.jpg", "Kyaukse":"Kyaukse_DT_overall.jpg", "Nyaung-U":"ညောင်ဦးခရိုင်.jpg",
   "Myingyan":"မြင်းခြံခရိုင်.jpg", "Pyin Oo Lwin":"ပြင်ဦးလွင်ခရိုင်.jpg", "Maubin":"မအူပင်ခရိုင်.jpg",
   "Kyonpyaw":"ကျုံပျော်ခရိုင်.jpg", "Thayet":"သရက်ခရိုင်.jpg", "Katha":"ကသာခရိုင်.jpg",
-  "Shwebo":"ရွှေဘိုခရိုင်.jpg", "Bokpyin":"ဘုတ်ပြင်းခရိုင်.jpg", "Bhamo":"ဗန်းမော်ခရိုင်.jpg",
-  "Myitkyina":"မြစ်ကြီးနားခရိုင်.jpg", "Tiddim":"တီးတန်.jpg", "Minbu":"Minn Buu District.jpg"
+  "Shwebo":"ရွှေဘိုခရိုင်.jpg", "Bokpyin":"ဘုတ်ပြင်းခရိုင်.jpg", "Tiddim":"တီးတန်.jpg", "Minbu":"Minn Buu District.jpg"
 };
 const cityFolder = "city-images/city/မြို့/";
 const cityImages = {
@@ -36,7 +35,6 @@ const cityImages = {
   "Mandalay": cityFolder + "မန္တလေးတိုင်း/The map of mandalay.jpg",
   "Pyin Oo Lwin": cityFolder + "မန္တလေးတိုင်း/ပြင်ဦးလွင်.jpg",
   "Meiktila": cityFolder + "မန္တလေးတိုင်း/မိတ္ထီလာမြို့.jpg",
-  "Bagan": cityFolder + "မန္တလေးတိုင်း/Bagan.jpg",
   "Pathein": cityFolder + "ဧရာဝတီတိုင်းဒေသကြီး/ပုသိမ်.jpg",
   "Hinthada": cityFolder + "ဧရာဝတီတိုင်းဒေသကြီး/ဟင်္သတမြို့.jpg",
   "Maubin": cityFolder + "ဧရာဝတီတိုင်းဒေသကြီး/မအူပင်မြို့.jpg",
@@ -763,7 +761,7 @@ const mapPlotSizes = {
   "dagon myothit district map": ["4x4", "5x5", "6x6"],
   "insein district map": ["3x4", "4x5.5"],
   "kamayut district map": ["4x3", "5x4"],
-  "twante district map": ["3x4", "3.5x5"],
+  "twanty district map": ["3x4", "3.5x5"],
   "botahtaung district map": ["3x4", "4x5"],
   "mingaladon district map": ["4x3", "3.5x5"],
   "kyaukse district map": ["4x3.5", "5x6"],
