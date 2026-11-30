@@ -25,13 +25,18 @@ const districtImages = {
   "Mingaladon":"မင်္ဂလာဒုံခရိုင်.jpg", "Kyaukse":"Kyaukse_DT_overall.jpg", "Nyaung-U":"ညောင်ဦးခရိုင်.jpg",
   "Myingyan":"မြင်းခြံခရိုင်.jpg", "Pyin Oo Lwin":"ပြင်ဦးလွင်ခရိုင်.jpg", "Maubin":"မအူပင်ခရိုင်.jpg",
   "Kyonpyaw":"ကျုံပျော်ခရိုင်.jpg", "Thayet":"သရက်ခရိုင်.jpg", "Katha":"ကသာခရိုင်.jpg",
-  "Shwebo":"ရွှေဘိုခရိုင်.jpg", "Bokpyin":"ဘုတ်ပြင်းခရိုင်.jpg", "Tiddim":"တီးတန်.jpg", "Minbu":"Minn Buu District.jpg"
+  "Shwebo":"ရွှေဘိုခရိုင်.jpg", "Bokpyin":"ဘုတ်ပြင်းခရိုင်.jpg", "Tiddim":"တီးတန်.jpg", "Minbu":"Minn Buu District.jpg",
+  "Chauk":"ချောက်ကြီးပုံ.png", "Bhamo":"ဗန်းမော်ခရိုင်.jpg", "Myitkyina":"မြစ်ကြီးနားခရိုင်.jpg"
 };
 const cityFolder = "city-images/city/မြို့/";
 const cityImages = {
   "Taikkyi": cityFolder + "ရန်ကုန်တိုင်း/တိုက်ကြီးမြို့.jpg",
   "Yangon": cityFolder + "ရန်ကုန်တိုင်း/ရန်ကုန်မြို့.jpg",
   "Hmawbi": cityFolder + "ရန်ကုန်တိုင်း/မှော်ဘီ.jpg",
+  "Kunchankone": cityFolder + "ရန်ကုန်တိုင်း/ကွမ်းခြံကုန်း_.jpg",
+  "Kawhmu": cityFolder + "ရန်ကုန်တိုင်း/ကော့မှူး_.jpg",
+  "Hlegu": cityFolder + "ရန်ကုန်တိုင်း/လှည်းကူး_.jpg",
+  "Kyauktan": cityFolder + "ရန်ကုန်တိုင်း/ကျောက်တန်း_.jpg",
   "Mandalay": cityFolder + "မန္တလေးတိုင်း/The map of mandalay.jpg",
   "Pyin Oo Lwin": cityFolder + "မန္တလေးတိုင်း/ပြင်ဦးလွင်.jpg",
   "Meiktila": cityFolder + "မန္တလေးတိုင်း/မိတ္ထီလာမြို့.jpg",
@@ -52,14 +57,7 @@ const cityImages = {
   "Banmauk": cityFolder + "စစ်ကိုင်းတိုင်း/ဗန်မောက်မြို့.jpg",
   "Shwebo": cityFolder + "စစ်ကိုင်းတိုင်း/ရွှေဘိုမြို့.jpg",
   "Myitkyina": cityFolder + "ကချင်ပြည်နယ်/မြစ်ကြီးနားမြို့.png",
-  "Mawlamyine": cityFolder + "မွန်ပြည်နယ်/မော်လမြိုင်မြို့.jpg",
-  "Sittwe": cityFolder + "ရခိုင်ပြည်နယ်/စစ်တွေမြို့.jpg",
   "Taunggyi": cityFolder + "ရှမ်းပြည်နယ်/တောင်ကြီး.jpg",
-  "Hopong": cityFolder + "ရှမ်းပြည်နယ်/ဟိုပုံးမြို့.jpg",
-  "Kalaw": cityFolder + "ရှမ်းပြည်နယ်/ကလော.jpg",
-  "Kengtung": cityFolder + "ရှမ်းပြည်နယ်/ကျိုင်းတုံမြို့.jpg",
-  "Tachileik": cityFolder + "ရှမ်းပြည်နယ်/တာချီလိတ်.jpg",
-  "Lashio": cityFolder + "ရှမ်းပြည်နယ်/လားရှိုး.jpg"
 };
 const cityMapTitles = {
   "Kokang Self-Administered Zone": "Kokang Self-Administered Zone"
