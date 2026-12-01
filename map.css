@@ -1333,8 +1333,36 @@ html[lang="my"] .download-promotion {
 
 .soft-copy-format-price {
   color: var(--primary-blue);
-  font-size: 0.8125rem;
+  font-size: 0.6875rem;
   font-weight: 600;
+}
+
+.soft-copy-format-prices {
+  display: grid;
+  gap: 1px;
+  margin-left: auto;
+}
+
+.soft-copy-format-promo {
+  color: #e63946;
+  font-size: 0.8125rem;
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: right;
+}
+
+.soft-copy-format-limited {
+  justify-self: end;
+  margin-top: 2px;
+  padding: 2px 5px;
+  border: 1px solid #dc2626;
+  border-radius: 4px;
+  background: #fde047;
+  color: #dc2626;
+  font-size: 0.625rem;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
 }
 
 .soft-copy-format-benefits,
